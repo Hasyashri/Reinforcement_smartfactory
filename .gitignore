@@ -1,0 +1,27 @@
+# ignore environment variable files
+.env
+.env.local
+.env.*.local
+venv/
+# ignore node modules
+node_modules/
+# ignore build output
+dist/
+build/
+#ignore large files
+*.log
+*.tmp
+*.bak
+# ignore OS generated files
+.DS_Store
+Thumbs.db
+# ignore IDE specific files
+.vscode/
+.idea/
+# Ignore python cache files
+__pycache__/
+*.pyc
+# Ignore python checkpoint files
+*.ckpt
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
