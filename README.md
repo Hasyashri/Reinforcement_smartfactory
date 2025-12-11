@@ -16,3 +16,11 @@ The project includes:
 - Baseline heuristics
 - Graphs and analysis
 - Jupyter demo notebook
+
+**Author:**
+
+Hasyashri Bhatt
+Krishna 
+Nikita 
+Aditya
+Fenil
